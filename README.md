@@ -38,6 +38,6 @@ The verified regression suite contains 12 tests. The red-team smoke benchmark re
 
 GitHub repository: https://github.com/dighesumeet7467-MAI/CAI-Mission10
 
-The Mission 10 brief requests the four Python modules and a report named `mission-10-doc.pdf`. The PDF currently committed here is named `Mission_10___CAI.pdf`; confirm the required filename before Moodle submission. Upload the report PDF to the Week 10 Moodle Assignment Drop-box and submit the repository URL in Tab 4 (`4. Transmit Solution`) of the USSE Noosphere portal.
 
-The mission brief does not require PS09 files. Keep this submission in its own Mission 10 repository.
+
+
